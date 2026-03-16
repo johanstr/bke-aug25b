@@ -77,5 +77,6 @@ window.onload = function() {
 
 function buttonClick(event)
 {
+    // Checken welke tekst op de button staat
     console.log('Button geklikt!');
 }
