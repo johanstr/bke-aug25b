@@ -77,6 +77,24 @@ window.onload = function() {
 
 function buttonClick(event)
 {
-    // Checken welke tekst op de button staat
-    console.log('Button geklikt!');
+    if(element_game_button.innerText == "Start ronde") {
+        // Stap 1 - Timer starten
+
+        // Stap 2 - Timer tonen
+
+        // Stap 3 - Willekeurig bepalen welke speler mag beginnen
+
+        // Stap 4 -  De beurt tonen
+
+        // Stap 5 - Cell in speelveld klikbaar maken
+
+        // Stap 6 - Speelveld leegmaken
+
+        // Stap 7 - Ronder nummer verhogen met 1
+
+        // Stap 8 - Nieuwe ronde nummer tonen
+
+        // Stap 9 - Tekst op de knop veranderen in 'Reset ronde'
+        
+    }
 }
